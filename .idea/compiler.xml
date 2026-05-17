@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="fw-cloud-elasticsearch-es7-starter-data" />
+        <module name="fw-cloud-docker" />
+        <module name="sample-fwcloud-boot-autoconfigure" />
+        <module name="fw-cloud-transaction-rocketmq-order" />
+        <module name="fw-springboot-socket" />
+        <module name="fw-cloud-transaction-seata-tcc-send" />
+        <module name="fw-cloud-admin-server" />
+        <module name="fw-cloud-transaction-lcn-txc-send" />
+        <module name="fw-cloud-ribbon-server" />
+        <module name="fw-cloud-stream" />
+        <module name="fw-cloud-mq-rocketmq" />
+        <module name="fw-cloud-transaction-rocketmq-send" />
+        <module name="fw-cloud-gateways-zuul-simple" />
+        <module name="fw-cloud-config-kafka-client" />
+        <module name="fw-cloud-tracking-zipkin-client-b" />
+        <module name="fw-cloud-gateways-zuul" />
+        <module name="fw-cloud-hystrix-turbine" />
+        <module name="fw-springboot-groovy" />
+        <module name="fw-cloud-tracking-zipkin-client-a" />
+        <module name="fw-cloud-elk" />
+        <module name="fw-register-zookeeper" />
+        <module name="fw-cloud-base-dao" />
+        <module name="fw-springboot-mongodb" />
+        <module name="fw-cloud-feign-okhttp" />
+        <module name="fw-springboot-lock" />
+        <module name="fw-cloud-transaction-lcn-lcn-order" />
+        <module name="fw-cloud-transaction-lcn-txc-order" />
+        <module name="fw-springboot-redis-pub-sub" />
+        <module name="fw-cloud-transaction-lcn-tcc-order" />
+        <module name="fw-cloud-transaction-lcn-tcc-send" />
+        <module name="fw-springboot-cache-redis-serializer" />
+        <module name="fw-cloud-apollo-client" />
+        <module name="fw-register-eureka" />
+        <module name="fw-cloud-drools-decision-table" />
+        <module name="fw-cloud-hystrix-dashboard" />
+        <module name="fw-cloud-tracking-zipkin-server" />
+        <module name="fw-security-oauth2-sso-server" />
+        <module name="fw-springboot-cache-redis" />
+        <module name="fw-springboot-sentinel" />
+        <module name="fw-cloud-drools-learning" />
+        <module name="fw-cloud-mq-rabbitmq" />
+        <module name="fw-cloud-ribbon-client" />
+        <module name="sample-fwcloud-boot-starter" />
+        <module name="fw-cloud-admin-client" />
+        <module name="fw-cloud-client-eureka" />
+        <module name="fw-cloud-jwt" />
+        <module name="fw-security-oauth2-sso-client1" />
+        <module name="fw-cloud-easyexcel-read" />
+        <module name="fw-cloud-hystrix-without-springcloud" />
+        <module name="fw-springboot-swagger" />
+        <module name="fw-security-oauth2-sso-client2" />
+        <module name="fw-cloud-feign-without-springcloud" />
+        <module name="fw-cloud-config-amqp-client" />
+        <module name="fw-cloud-hystrix-ribbon" />
+        <module name="fw-cloud-actuator" />
+        <module name="fw-cloud-easyexcel-write" />
+        <module name="fw-security-validate" />
+        <module name="fw-cloud-client-nacos" />
+        <module name="fw-cloud-config-native-server" />
+        <module name="fw-springboot-dynamic-datasource" />
+        <module name="fw-cloud-transaction-seata-at-order" />
+        <module name="fw-cloud-transaction-seata-tcc-order" />
+        <module name="fw-cloud-drools-workbench" />
+        <module name="fw-cloud-gateways-gateway-simple" />
+        <module name="fw-springboot-profile" />
+        <module name="fw-cloud-admin-eureka" />
+        <module name="fw-cloud-config-native-client" />
+        <module name="fw-security-oauth2" />
+        <module name="sample-fwcloud-boot-sample" />
+        <module name="fw-springboot-cache-jedis" />
+        <module name="fw-cloud-upload" />
+        <module name="fw-cloud-elasticsearch-custom6" />
+        <module name="fw-cloud-easyexcel-web" />
+        <module name="fw-springboot-cache-guava" />
+        <module name="fw-cloud-config-native-client-jce" />
+        <module name="fw-springboot-hello" />
+        <module name="fw-cloud-transaction-base-dao" />
+        <module name="fw-cloud-client-consul" />
+        <module name="fw-cloud-client-zookeeper" />
+        <module name="fw-cloud-feign-client" />
+        <module name="fw-cloud-mq-kafka" />
+        <module name="fw-cloud-gateways-zuul-extend" />
+        <module name="fw-cloud-hystrix-feign" />
+        <module name="fw-register-nacos" />
+        <module name="fw-security-form" />
+        <module name="fw-cloud-transaction-seata-at-send" />
+        <module name="fw-springboot-international" />
+        <module name="fw-cloud-gateways-gateway" />
+        <module name="fw-cloud-drools-example" />
+        <module name="fw-register-consul" />
+        <module name="fw-cloud-elasticsearch-es7-bboss" />
+        <module name="fw-cloud-transaction-lcn-lcn-send" />
+        <module name="fw-cloud-common" />
+        <module name="fw-cloud-feign-api" />
+        <module name="fw-cloud-nacos-client" />
+        <module name="fw-cloud-elasticsearch-es7-xml" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="fw-cloud-actuator" options="-parameters" />
+      <module name="fw-cloud-admin-client" options="-parameters" />
+      <module name="fw-cloud-admin-eureka" options="-parameters" />
+      <module name="fw-cloud-admin-server" options="-parameters" />
+      <module name="fw-cloud-apollo-client" options="-parameters" />
+      <module name="fw-cloud-base-dao" options="-parameters" />
+      <module name="fw-cloud-client-consul" options="-parameters" />
+      <module name="fw-cloud-client-eureka" options="-parameters" />
+      <module name="fw-cloud-client-nacos" options="-parameters" />
+      <module name="fw-cloud-client-zookeeper" options="-parameters" />
+      <module name="fw-cloud-common" options="-parameters" />
+      <module name="fw-cloud-config-amqp-client" options="-parameters" />
+      <module name="fw-cloud-config-kafka-client" options="-parameters" />
+      <module name="fw-cloud-config-native-client" options="-parameters" />
+      <module name="fw-cloud-config-native-client-jce" options="-parameters" />
+      <module name="fw-cloud-config-native-server" options="-parameters" />
+      <module name="fw-cloud-docker" options="-parameters" />
+      <module name="fw-cloud-drools-decision-table" options="-parameters" />
+      <module name="fw-cloud-drools-example" options="-parameters" />
+      <module name="fw-cloud-drools-learning" options="-parameters" />
+      <module name="fw-cloud-drools-workbench" options="-parameters" />
+      <module name="fw-cloud-easyexcel-read" options="-parameters" />
+      <module name="fw-cloud-easyexcel-web" options="-parameters" />
+      <module name="fw-cloud-easyexcel-write" options="-parameters" />
+      <module name="fw-cloud-elasticsearch-custom6" options="-parameters" />
+      <module name="fw-cloud-elasticsearch-es7-bboss" options="-parameters" />
+      <module name="fw-cloud-elasticsearch-es7-starter-data" options="-parameters" />
+      <module name="fw-cloud-elasticsearch-es7-xml" options="-parameters" />
+      <module name="fw-cloud-elk" options="-parameters" />
+      <module name="fw-cloud-feign-api" options="-parameters" />
+      <module name="fw-cloud-feign-client" options="-parameters" />
+      <module name="fw-cloud-feign-okhttp" options="-parameters" />
+      <module name="fw-cloud-feign-without-springcloud" options="-parameters" />
+      <module name="fw-cloud-gateways-gateway" options="-parameters" />
+      <module name="fw-cloud-gateways-gateway-simple" options="-parameters" />
+      <module name="fw-cloud-gateways-zuul" options="-parameters" />
+      <module name="fw-cloud-gateways-zuul-extend" options="-parameters" />
+      <module name="fw-cloud-gateways-zuul-simple" options="-parameters" />
+      <module name="fw-cloud-hystrix-dashboard" options="-parameters" />
+      <module name="fw-cloud-hystrix-feign" options="-parameters" />
+      <module name="fw-cloud-hystrix-ribbon" options="-parameters" />
+      <module name="fw-cloud-hystrix-turbine" options="-parameters" />
+      <module name="fw-cloud-hystrix-without-springcloud" options="-parameters" />
+      <module name="fw-cloud-jwt" options="-parameters" />
+      <module name="fw-cloud-mq-kafka" options="-parameters" />
+      <module name="fw-cloud-mq-rabbitmq" options="-parameters" />
+      <module name="fw-cloud-mq-rocketmq" options="-parameters" />
+      <module name="fw-cloud-nacos-client" options="-parameters" />
+      <module name="fw-cloud-ribbon-client" options="-parameters" />
+      <module name="fw-cloud-ribbon-server" options="-parameters" />
+      <module name="fw-cloud-stream" options="-parameters" />
+      <module name="fw-cloud-tracking-zipkin-client-a" options="-parameters" />
+      <module name="fw-cloud-tracking-zipkin-client-b" options="-parameters" />
+      <module name="fw-cloud-tracking-zipkin-server" options="-parameters" />
+      <module name="fw-cloud-transaction-base-dao" options="-parameters" />
+      <module name="fw-cloud-transaction-lcn-lcn-order" options="-parameters" />
+      <module name="fw-cloud-transaction-lcn-lcn-send" options="-parameters" />
+      <module name="fw-cloud-transaction-lcn-tcc-order" options="-parameters" />
+      <module name="fw-cloud-transaction-lcn-tcc-send" options="-parameters" />
+      <module name="fw-cloud-transaction-lcn-txc-order" options="-parameters" />
+      <module name="fw-cloud-transaction-lcn-txc-send" options="-parameters" />
+      <module name="fw-cloud-transaction-rocketmq-order" options="-parameters" />
+      <module name="fw-cloud-transaction-rocketmq-send" options="-parameters" />
+      <module name="fw-cloud-transaction-seata-at-order" options="-parameters" />
+      <module name="fw-cloud-transaction-seata-at-send" options="-parameters" />
+      <module name="fw-cloud-transaction-seata-tcc-order" options="-parameters" />
+      <module name="fw-cloud-transaction-seata-tcc-send" options="-parameters" />
+      <module name="fw-cloud-upload" options="-parameters" />
+      <module name="fw-register-consul" options="-parameters" />
+      <module name="fw-register-eureka" options="-parameters" />
+      <module name="fw-register-nacos" options="-parameters" />
+      <module name="fw-register-zookeeper" options="-parameters" />
+      <module name="fw-security-form" options="-parameters" />
+      <module name="fw-security-oauth2" options="-parameters" />
+      <module name="fw-security-oauth2-sso-client1" options="-parameters" />
+      <module name="fw-security-oauth2-sso-client2" options="-parameters" />
+      <module name="fw-security-oauth2-sso-server" options="-parameters" />
+      <module name="fw-security-validate" options="-parameters" />
+      <module name="fw-springboot-cache-guava" options="-parameters" />
+      <module name="fw-springboot-cache-jedis" options="-parameters" />
+      <module name="fw-springboot-cache-redis" options="-parameters" />
+      <module name="fw-springboot-cache-redis-serializer" options="-parameters" />
+      <module name="fw-springboot-dynamic-datasource" options="-parameters" />
+      <module name="fw-springboot-groovy" options="-parameters" />
+      <module name="fw-springboot-hello" options="-parameters" />
+      <module name="fw-springboot-international" options="-parameters" />
+      <module name="fw-springboot-lock" options="-parameters" />
+      <module name="fw-springboot-mongodb" options="-parameters" />
+      <module name="fw-springboot-profile" options="-parameters" />
+      <module name="fw-springboot-redis-pub-sub" options="-parameters" />
+      <module name="fw-springboot-sentinel" options="-parameters" />
+      <module name="fw-springboot-socket" options="-parameters" />
+      <module name="fw-springboot-swagger" options="-parameters" />
+      <module name="sample-fwcloud-boot-autoconfigure" options="-parameters" />
+      <module name="sample-fwcloud-boot-sample" options="-parameters" />
+      <module name="sample-fwcloud-boot-starter" options="-parameters" />
+    </option>
+  </component>
+</project>
